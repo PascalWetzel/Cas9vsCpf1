@@ -1,7 +1,13 @@
-result3_old_control.txt
-result4_new_control.txt
-result5_strict_old_control.txt
-result6_strict_new_control.txt
+result*.txt
 goanacas12a
 goanacas12a2
 reads/
+ST_June_2017_K562_800x_LV7A_DPI7/
+Ref/
+Bed_regions/
+barcodes*.txt
+regions*.bed
+sequence.txt
+improved_sequence.txt
+extended_improved_sequence.txt
+conventional_sequence.txt
